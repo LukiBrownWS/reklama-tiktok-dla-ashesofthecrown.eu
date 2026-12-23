@@ -7,6 +7,7 @@ Projekt społeczności, niezwiązany z Warhorse Studios.
 
 - `wideo/ashes_tiktok_proba_v1.mp4`: wersja próbna 1, pełna jakość
 - `wideo/ashes_tiktok_proba_v1_discord.mp4`: ta sama wersja w 720×1280
+- `wideo/ashes_tiktok_powiadomienia_v1.mp4`: „Gdyby w 1403 były powiadomienia” (26 s, humor), budowanie: `./powiadomienia/build.sh`
 
 ## Budowanie
 

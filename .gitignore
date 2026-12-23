@@ -1,0 +1,10 @@
+# pliki generowane przez build.sh
+clip/
+out/
+film.html
+audio.wav
+
+node_modules/
+__pycache__/
+.env
+.env.*

@@ -1,7 +1,7 @@
 # pliki generowane przez build.sh
 clip/
 out/
-film.html
+/film.html
 audio.wav
 
 node_modules/

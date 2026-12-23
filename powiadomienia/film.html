@@ -1,0 +1,51 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="../fonts.css"><style>
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#1B1712;color:#EADFC6;font-family:Alegreya,serif}
+#st,.full{position:absolute;inset:0;overflow:hidden}#bg{position:absolute;left:-40px;top:-40px;width:1160px;height:2000px}
+#win{position:absolute;left:40px;top:372px;width:1000px;height:860px;overflow:hidden;border:5px solid #C9A24E;box-shadow:0 0 70px #000}#win img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+#cap{position:absolute;left:70px;width:940px;top:150px;text-align:center;font:700 98px/1.02 "Grenze Gotisch";text-shadow:0 5px 0 #000a,0 0 40px #000}.r{color:#E8604F}
+.n{position:absolute;left:60px;width:880px;height:172px;background:#EFE4CA;color:#241b13;border:4px solid #C9A24E;border-radius:34px;display:flex;align-items:center;gap:26px;padding:0 30px 4px 24px;box-shadow:0 16px 40px #000b;transform-origin:50% 50%}
+.n .i{flex:none;width:116px;height:116px;border-radius:26px;background:#B0352A;display:grid;place-items:center}.n .i svg{width:84px;height:84px}
+.n .a{font-size:32px;font-weight:700;color:#8b6a3a;display:flex;justify-content:space-between}.n .b{flex:1}.n .t{font-size:45px;font-weight:700;line-height:1.04;margin-top:2px}
+#dark{background:#120e0a;display:none}#end{display:none}#end>img{position:absolute;inset:0;width:100%;height:100%}
+#logo{position:absolute;left:340px;top:190px;width:400px;height:400px}#e1{position:absolute;left:0;width:1080px;top:625px;text-align:center}
+#e1 h1{font:700 112px/1 "Grenze Gotisch";text-shadow:0 5px 0 #000}#e1 p{font-size:54px;font-weight:700;margin-top:12px}
+#inv{position:absolute;left:90px;top:870px;width:900px;background:#EFE4CA;color:#241b13;border:4px solid #C9A24E;border-radius:38px;padding:34px 38px 38px;box-shadow:0 20px 50px #000c}
+#inv h3{font-size:34px;color:#8b6a3a}#inv p{font-size:52px;font-weight:700;line-height:1.08;margin:4px 0 26px}#inv div{display:flex;gap:22px}
+#inv span{flex:1;text-align:center;font-size:46px;font-weight:700;padding:20px 0 24px;border-radius:22px;background:#d3c199}#inv #ok{background:#B0352A;color:#fff3d6}
+#e3{position:absolute;left:0;width:1080px;top:1270px;text-align:center}#e3 p{font-size:58px;font-weight:700;color:#E2BE6C}#e3 small{display:block;font-size:31px;margin-top:16px}
+#tap{position:absolute;width:120px;height:120px;border-radius:50%;border:9px solid #E8604F;left:250px;top:1080px;opacity:0}#fl{background:#fff2cf;opacity:0}#gr{background:url(../clip/grain.png);opacity:.06;mix-blend-mode:overlay}
+</style><div id="st"><img id="bg"><div id="win"><img id="im"></div><div id="cap">Gdyby w 1403 były <span class="r">powiadomienia</span></div>
+<div class="full" id="dark"></div><div id="ns"></div>
+<div class="full" id="end"><img src="../clip/end.jpg"><img id="logo" src="../site/aotc_emblemat_srebro.svg" style="inset:auto;left:340px;top:190px;width:400px;height:400px">
+<div id="e1"><h1><span class="r">A</span>shes of the <span class="r">C</span>rown</h1><p>Historyczny roleplay w KCD2 na PC</p></div>
+<div id="inv"><h3>Zaproszenie z Kutnej Hory</h3><p>Czechy, 1403. Wchodzisz?</p><div><span id="ok">Dołącz</span><span>Udawaj trupa</span></div></div><div id="tap"></div>
+<div id="e3"><p>Discord: link w bio</p><small>Projekt społeczności, niezwiązany z Warhorse Studios</small></div></div>
+<div class="full" id="fl"></div><div class="full" id="gr"></div></div><script>
+const $=i=>document.getElementById(i),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),P='fill="none" stroke="#EFE4CA" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"',F='fill="#EFE4CA"';
+const IC={grosz:`<circle cx="50" cy="50" r="36" ${P}/><path d="M32 62V42l10 9 8-15 8 15 10-9v20z" ${F}/>`,mlot:`<path d="M50 44L28 86" ${P}/><path d="M26 22L72 14 78 38 32 48z" ${F}/>`,ryba:`<path d="M12 50Q42 16 70 50 42 84 12 50zM68 50l22-20v40z" ${F}/><circle cx="32" cy="46" r="5" fill="#B0352A"/>`,kufel:`<path d="M22 34h42v50H22z" ${F}/><path d="M66 44q20 0 20 14t-20 14" ${P}/><circle cx="30" cy="28" r="12" ${F}/><circle cx="46" cy="23" r="13" ${F}/><circle cx="60" cy="29" r="11" ${F}/>`,kolo:`<circle cx="50" cy="50" r="36" ${P}/><path d="M50 14v72M14 50h72M25 25l50 50M75 25L25 75" ${P} style="stroke-width:5"/>`,osoba:`<circle cx="50" cy="32" r="18" ${F}/><path d="M16 88q0-34 34-34t34 34z" ${F}/>`,slonce:`<circle cx="50" cy="50" r="19" ${F}/><path d="M50 8v12M50 80v12M8 50h12M80 50h12M20 20l9 9M71 71l9 9M80 20l-9 9M29 71l-9 9" ${P}/>`,miecze:`<path d="M20 16L78 80M80 16L22 80M14 66l22 22M86 66L64 88" ${P}/>`,ksiezyc:`<path d="M64 14a38 38 0 1 0 24 52A32 32 0 0 1 64 14z" ${F}/>`,pioro:`<path d="M20 88L46 52" ${P}/><path d="M38 60Q40 22 86 12 84 60 42 66z" ${F}/>`};
+// [start, koniec, ikona, aplikacja, tekst, poziom w stosie]
+const N=[[.75,2.4,'grosz','Mennica','Wpłynęło 12 groszy. Nie przepij.',0],
+[2.7,5.2,'mlot','Kowal','Twój miecz jest gotowy!',0],[3.8,5.2,'mlot','Kowal','To znaczy prawie.',1],
+[5.5,8,'ryba','Ryba','Widzę ten haczyk.',0],[6.6,8,'kufel','Karczma','Stolik czeka. Rachunek też.',1],
+[8.3,11,'kolo','Przypomnienie','Oddaj wóz. 3 dni po terminie.',0],[9.6,11,'osoba','Mikuláš','Widzę, że odczytałeś.',1],
+[11.4,13.4,'slonce','Pogoda','Słonecznie. Po południu przelotni Kumani.',0],
+[13.5,18,'miecze','Kumani','Są w pobliżu: 40 m',0],[14.1,18,'miecze','Kumani','Są w pobliżu: 5 m',1],[14.8,18,'ksiezyc','Tryb nocny','Nie przeszkadzać: włączono',2],[16.1,18,'miecze','Kumani','Będziemy przeszkadzać.',3],
+[18.5,21,'pioro','Kronika','Zapisano: uciekłeś przez okno.',0],[19.6,21,'pioro','Kronika','Ktoś zawsze pamięta.',1]];
+// [start, koniec, klip, liczba klatek]
+const S=[[0,2.4,'kh',1],[2.4,5.2,'kuj',24],[5.2,8,'low',25],[8,11,'st',1],[11,13.4,'la',1],[13.4,18,'raid',47]],I={};
+window.DUR=26;window.ready=(async()=>{const L=(k,s)=>{const m=new Image;m.src=s;return m.decode().then(()=>I[k]=m)};const J=[];for(const[, ,n,c]of S){for(let i=0;i<c;i++)J.push(L(n+i,`../clip/${n}_${i}.jpg`));J.push(L(n+'b',`../clip/${n}_bg.jpg`))}await Promise.all(J);
+for(const f of['700 50px "Grenze Gotisch"','700 50px Alegreya'])await document.fonts.load(f,'Aąćęłńóśźżáš');await Promise.all([...document.images].filter(i=>i.src).map(i=>i.decode()));
+$('ns').innerHTML=N.map((n,i)=>`<div class="n" id="n${i}"><div class="i"><svg viewBox="0 0 100 100">${IC[n[2]]}</svg></div><div class="b"><div class="a"><span>${n[3]}</span><span>teraz</span></div><div class="t">${n[4]}</div></div></div>`).join('')})();
+const spring=x=>x<=0?0:1-Math.exp(-9*x)*Math.cos(14*x);
+window.draw=async t=>{const f=Math.round(t*30);let sh=0,fl=0;const s=S.find(s=>t>=s[0]&&t<s[1]),raid=t>=13.4&&t<18;
+$('dark').style.display=t>=18&&t<21?'block':'none';$('end').style.display=t>=21?'block':'none';
+if(s){const[a,b,n,c]=s,u=(t-a)/(b-a);let i=c==1?0:Math.floor(((t-a)*12)%c);if(raid)i=t<15.1?Math.floor((t-a)/1.7*17):Math.min(46,29+Math.floor((t-15.1)/2.9*18));$('im').src=I[n+i].src;$('bg').src=I[n+'b'].src;await Promise.all([$('im').decode(),$('bg').decode()]);
+$('im').style.transform=`scale(${1.03+.09*u})`;$('win').style.transform=a?`translateX(${1100*(1-cl(spring((t-a)*1.6),0,1.03))}px)`:'';if(raid)sh=5+9*cl((t-16)/2)}
+$('cap').style.display=t<18?'block':'none';$('cap').style.transform=t<.5?`scale(${1+.12*(1-t*2)})`:'';
+N.forEach((n,i)=>{const e=$('n'+i),k=t-n[0],on=k>=0&&t<n[1];e.style.display=on?'flex':'none';if(!on)return;const p=spring(k*1.3),dark=n[0]>=18,wob=k<.45?Math.sin(k*70)*7*(1-k/.45):0;
+e.style.top=(dark?760+n[5]*200:(raid?870:1030)+n[5]*186)+'px';e.style.transform=`translate(${wob}px,${-160*(1-p)}px) scale(${.75+.25*p})`;e.style.opacity=cl(k*9)});
+if(t>=18&&t<18.2)fl=1-(t-18)*5;
+if(t>=21){const k=t-21;fl=.5*(1-cl(k*4));const z=(e,x)=>{e.style.opacity=cl(x*6);e.style.transform=`scale(${.8+.2*spring(x)})`};z($('logo'),k+.05);z($('e1'),k-.25);z($('inv'),k-.8);z($('e3'),k-2.6);
+const q=k-2;$('ok').style.transform=`scale(${q>0&&q<.2?.9:1+.03*Math.sin(cl(k-2.4,0,9)*7)})`;$('tap').style.opacity=q>0?1-cl(q*2.2):0;$('tap').style.transform=`scale(${.4+q*2.4})`}
+$('st').style.transform=sh?`translate(${Math.sin(f*2.7)*sh}px,${Math.cos(f*3.9)*sh}px) scale(1.02)`:'';$('fl').style.opacity=cl(fl);$('gr').style.backgroundPosition=`${f*137%540}px ${f*211%540}px`};
+</script>
